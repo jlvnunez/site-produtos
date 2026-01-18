@@ -1,5 +1,5 @@
 :root {
-            --bg-color: #0f0f10;
+            --bg-color: rgb(15, 15, 16);
             --shopee: #ee4d2d;
             --magalu: #0086ff;
             --mercadolivre: #ffe600;
@@ -28,10 +28,13 @@
         }
 
         header { margin-bottom: 30px; }
+       
         
         .profile-pic {
-            width: 90px;
-            height: 90px;
+            /* width: 90px; */
+            /* height: 90px; */
+            width: 200px;
+            height: 200px;
             border-radius: 50%;
             border: 2px solid white;
             margin-bottom: 15px;
